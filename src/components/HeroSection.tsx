@@ -1,6 +1,6 @@
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import doctorPhoto from "@/assets/doctor-photo.jpg";
+import doctorPhoto from "@/assets/doctor-photo.png";
 
 const HeroSection = () => {
   return (
